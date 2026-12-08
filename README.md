@@ -1,98 +1,153 @@
 <div align="center">
 
 <!-- HERO BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2c59,50:163b73,100:008080&height=210&section=header&text=ECTC%20Tomsk%20%7C%20B2B%20ChemTech%20Localization&fontSize=30&fontColor=ffffff&fontAlignY=38&desc=Cross-Border%20Engineering%20%26%20Asian%20Market%20Entry%20(RU%20%E2%86%94%20ZH%20%2F%20EN)&descAlignY=60&descSize=16" alt="ECTC Tomsk B2B Localization Banner" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2c59,50:163b73,100:008080&height=220&section=header&text=ECTC%20Tomsk%20%7C%20China%20B2B%20Market%20Entry&fontSize=32&fontColor=ffffff&fontAlignY=38&desc=Turnkey%20Engineering%20Localization%20%26%20Cross-Border%20R%26D%20(RU%20%E2%86%94%20ZH%20%2F%20EN)&descAlignY=62&descSize=16" alt="ECTC Tomsk B2B Localization Banner" width="100%" />
 
-<!-- NAVIGATION BUTTONS -->
+<!-- PRIMARY CTA BUTTONS -->
 <p>
   <a href="https://catherinepleshkova.github.io/ectc-chem-b2b-localization/">
-    <img src="https://img.shields.io/badge/LIVE_DEMO_PORTAL-Открыть_B2B--прототип-008080?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo" />
-  </a>
-  <a href="#-русский--бизнес-задача-и-методология">
-    <img src="https://img.shields.io/badge/RU-Описание_кейса-0f2c59?style=for-the-badge" alt="RU" />
-  </a>
-  <a href="#-english--b2b-localization--market-entry-case">
-    <img src="https://img.shields.io/badge/EN-Case_Overview-1e427a?style=for-the-badge" alt="EN" />
-  </a>
-  <a href="#-简体中文--中俄化工工程技术合作与本地化原型">
-    <img src="https://img.shields.io/badge/ZH-项目说明-0d9488?style=for-the-badge" alt="ZH" />
+    <img src="https://img.shields.io/badge/🚀_OPEN_LIVE_PORTAL-Смотреть_B2B--демо-008080?style=for-the-badge" alt="Live Demo" />
   </a>
 </p>
 
-<!-- TECH & DOMAIN BADGES -->
+<!-- LANGUAGE JUMP BUTTONS -->
 <p>
-  <img src="https://img.shields.io/badge/Domain-Fine_Chemicals_%26_Scale--Up-blue?style=flat-square" alt="Domain" />
-  <img src="https://img.shields.io/badge/Languages-RU_%7C_EN_(C1)_%7C_ZH_(HSK_5)-008080?style=flat-square" alt="Languages" />
-  <img src="https://img.shields.io/badge/Standards-GOST_%2F_GB_%2F_PDP_(TRL_3--8)-slate?style=flat-square" alt="Standards" />
-  <img src="https://img.shields.io/badge/Status-Interactive_B2B_Prototype-success?style=flat-square" alt="Status" />
+  <a href="#-ru--упаковка-инжиниринга-под-рынок-кнр">
+    <img src="https://img.shields.io/badge/🇷🇺_Русский-0f2c59?style=for-the-badge" alt="RU" />
+  </a>
+  <a href="#-en--b2b-chemtech-localization-kit">
+    <img src="https://img.shields.io/badge/🇬🇧_English-1e427a?style=for-the-badge" alt="EN" />
+  </a>
+  <a href="#-zh--中俄化工工程跨境合作方案">
+    <img src="https://img.shields.io/badge/🇨🇳_简体中文-0d9488?style=for-the-badge" alt="ZH" />
+  </a>
+</p>
+
+<!-- KEY METRICS STRIP -->
+<p>
+  <img src="https://img.shields.io/badge/TRL_Cycle-3_%E2%86%92_8_(Lab_to_Plant)-0f2c59?style=flat-square" alt="TRL" />
+  <img src="https://img.shields.io/badge/Standards-GOST_%7C_GB_%7C_PDP-008080?style=flat-square" alt="Standards" />
+  <img src="https://img.shields.io/badge/Languages-RU_%7C_EN_(C1)_%7C_ZH_(HSK_5)-1e427a?style=flat-square" alt="Languages" />
 </p>
 
 </div>
 
 ---
 
-## 🇷🇺 Русский | Бизнес-задача и методология
+## 🇷🇺 RU | Упаковка инжиниринга под рынок КНР
 
-### Контекст и ценность для бизнеса
-Выход российских R&D- и инжиниринговых центров (на примере **ИХТЦ Томск**) на рынок Китая требует не буквального перевода буклетов, а **инженерно-коммерческой локализации**. Китайские химические технопарки (`化工园区`), производители нестандартного оборудования (`非标设备`) и промышленные корпорации принимают решения о партнерстве через призму институционального статуса, стандартов проектирования (`工艺包 / PDP`) и зрелости технологии (`TRL`).
+> **Суть решения:** Готовый прототип экспортно-импортной B2B-витрины для **ИХТЦ (Томск)**. Переводит сложные R&D-компетенции на язык денег и стандартов, понятный китайским химтехнопаркам (`化工园区`) и заводам-изготовителям оборудования.
 
-Данный репозиторий — готовый **B2B-прототип цифрового витринного портала и терминологического стандарта**, разработанный для снижения коммуникационных и технических рисков в трансграничных проектах РФ ↔ КНР.
+<table>
+  <tr>
+    <th width="33%">❌ Проблема (Как обычно)</th>
+    <th width="33%">✅ Решение (В этом прототипе)</th>
+    <th width="33%">📈 Бизнес-эффект для ИХТЦ</th>
+  </tr>
+  <tr>
+    <td>Буквальный перевод буклетов, где теряется статус и специфика масштабирования</td>
+    <td><b>Смысловая B2B-адаптация</b> под госкорпорации КНР: акцент на связку с ТГУ и выпуск ИДП (<code>工艺包</code>)</td>
+    <td>Рост доверия на старте переговоров с крупными индустриальными партнерами</td>
+  </tr>
+  <tr>
+    <td>Разнобой в терминах при закупке нестандартных реакторов в Китае</td>
+    <td><b>Трехъязычный глоссарий (RU–EN–ZH)</b> с привязкой к стандартам ГОСТ / GB и уровням TRL</td>
+    <td>Снижение технических рисков и ускорение согласования ТЗ с поставщиками</td>
+  </tr>
+  <tr>
+    <td>Односторонний фокус только на «продажу НИОКР»</td>
+    <td><b>Двусторонний B2B-интерфейс:</b> экспорт технологий + аудит китайских заводов (<code>非标设备</code>)</td>
+    <td>Готовая воронка входящих заявок под оба ключевых вектора работы центра</td>
+  </tr>
+</table>
 
-### Что реализовано в прототипе
-1. **Интерактивный трехъязычный B2B-портал (`ZH-Hans` / `EN` / `RU`):**
-   * Упаковка ключевых компетенций: масштабирование технологий от лаборатории до промышленного цеха (`TRL 3 → TRL 8`), разработка исходных данных на проектирование (ИДП / PDP), контрактный синтез и технологический аудит поставщиков оборудования в КНР.
-   * **Режим локализатора (`RU + Комментарии`):** встроенные методологические пояснения, объясняющие логику смысловых и культурных замен для китайских B2B-заказчиков.
-2. **Отраслевой трехъязычный глоссарий (`RU — EN — ZH`):**
-   * Стандартизированная база терминов по малотоннажной химии (МТХ), катализу, базовому инжинирингу (FEED) и проектированию с живым поиском прямо на странице.
+### Что внутри демо-портала
+* **Переключатель языков `ZH / EN / RU`:** мгновенная смена витрины под целевого контрагента.
+* **Режим локализатора (`RU + Комментарии`):** встроенные методологические сноски — *почему* для китайского рынка выбраны именно эти формулировки.
+* **Интерактивная база терминов:** живой поиск по ключевым понятиям МТХ, катализа и базового инжиниринга.
+
+👉 **[Открыть интерактивный B2B-портал →](https://catherinepleshkova.github.io/ectc-chem-b2b-localization/)**
 
 ---
 
-## 🇬🇧 English | B2B Localization & Market Entry Case
+## 🇬🇧 EN | B2B ChemTech Localization Kit
 
-### Business Objective
-Expanding industrial R&D and chemical engineering services (modeled on **ECTC Tomsk**) into Asian markets requires deep **technical and cultural localization** rather than word-for-word translation. Chinese chemical industrial parks (`化工园区`), custom equipment manufacturers, and enterprise buyers evaluate partners based on institutional credibility, Process Design Package (`PDP`) readiness, and `TRL 3–8` governance.
+> **Value Proposition:** A turnkey Asian market-entry prototype for **ECTC Tomsk**. Translates lab-to-plant R&D capabilities into the commercial and technical language of Chinese chemical industrial parks (`化工园区`) and OEM equipment vendors.
 
-This repository presents a **turnkey B2B localization prototype** designed to accelerate cross-border technology transfer, contract R&D, and equipment sourcing between Russia and China.
+<table>
+  <tr>
+    <th width="33%">❌ Bottleneck</th>
+    <th width="33%">✅ Prototype Solution</th>
+    <th width="33%">📈 Commercial Impact</th>
+  </tr>
+  <tr>
+    <td>Generic translation that misses institutional weight & scale-up metrics</td>
+    <td><b>B2B Value Reframing:</b> highlights university R&D backing & turnkey <code>PDP</code> delivery</td>
+    <td>Faster trust-building with enterprise buyers in China & APAC</td>
+  </tr>
+  <tr>
+    <td>Terminology friction in cross-border equipment sourcing</td>
+    <td><b>Trilingual Glossary (RU–EN–ZH)</b> aligned with <code>GOST</code>, <code>GB</code> & <code>TRL 3–8</code></td>
+    <td>Eliminates spec ambiguities in technical audits & RFPs</td>
+  </tr>
+  <tr>
+    <td>Static PDF brochures unsuitable for rapid B2B lead capture</td>
+    <td><b>Interactive Web Showcase</b> with built-in inquiry routing & localization rationale</td>
+    <td>Ready-to-deploy digital asset for trade missions & negotiations</td>
+  </tr>
+</table>
 
-### Key Deliverables
-* **Trilingual B2B Landing Portal (`ZH-Hans` / `EN` / `RU`):** Interactive showcase covering lab-to-plant process scale-up, PDP/FEED engineering aligned with `GOST` and `GB` standards, and technical vendor auditing in China.
-* **Localization Rationale Layer:** Built-in annotations (accessible in the RU switcher mode) detailing how value propositions are reframed for Chinese industrial decision-makers.
-* **Searchable Trilingual Terminology Glossary:** Harmonized `RU–EN–ZH` vocabulary covering specialty & fine chemicals, heterogeneous catalysis, feasibility studies (`FS`), and pilot plant operations.
+👉 **[Launch Live Interactive Demo →](https://catherinepleshkova.github.io/ectc-chem-b2b-localization/)**
 
 ---
 
-## 简体中文 | 中俄化工工程技术合作与本地化原型
+## 🇨🇳 ZH | 中俄化工工程跨境合作方案
 
-### 项目背景与商业价值
-俄罗斯领先的化工工程研发中心（以**托木斯克化工工程技术中心 ECTC** 为例）在与中国化工园区、制药企业及化工装备制造商开展跨境合作时，面临的核心痛点不仅是语言转换，更是**工程标准（GOST 与 GB）与商业话语体系的精准对接**。
+> **核心价值：** 专为**托木斯克化工工程技术中心（ECTC）**打造的面向中国工业级 B2B 客户的数字化展示原型。打通俄罗斯实验室研发与全球供应链之间的语言与标准壁垒。
 
-本项目构建了一套面向中国工业级 B2B 客户的**三语数字化展示门户与核心术语标准库**，旨在降低中俄技术转移、委托研发（Contract R&D）及非标化工设备联合采购中的沟通成本与技术歧义。
+<table>
+  <tr>
+    <th width="33%">⚙️ 核心业务模块</th>
+    <th width="33%">🎯 解决的行业痛点</th>
+    <th width="33%">🤝 合作交付物</th>
+  </tr>
+  <tr>
+    <td><b>工艺放大 (TRL 3 → 8)</b></td>
+    <td>小试到工业化装置的放大风险与技术瓶颈</td>
+    <td>完整工艺包 (<code>PDP</code>) 及基础工程设计</td>
+  </tr>
+  <tr>
+    <td><b>非标设备跨境对接</b></td>
+    <td>中俄化工装备设计规范（GOST / GB）差异</td>
+    <td>中国优质设备商技术审计与标准适配</td>
+  </tr>
+  <tr>
+    <td><b>中俄英三语术语标准库</b></td>
+    <td>跨国研发与商务谈判中的专业词汇歧义</td>
+    <td>网页端实时检索术语库（涵盖催化与精细化工）</td>
+  </tr>
+</table>
 
-### 核心模块
-1. **三语交互式 B2B 业务门户（简体中文 / 英语 / 俄语）：**
-   * 聚焦**精细化工工艺放大（TRL 3 → TRL 8）**、**工艺包（PDP）开发**、催化剂定制研发及中国非标化工设备技术审计。
-   * 针对中国大型国企与化工园区的决策偏好，强化“依托国家重点研究型大学”的科研背书与全周期工程交付能力。
-2. **中俄英化工工程核心术语库（Terminology Glossary）：**
-   * 涵盖精细化工、多相催化、中试放大、可行性研究（可研）及基础工程设计等高频专业词汇，支持网页端实时检索。
+👉 **[点击访问三语交互式演示门户 →](https://catherinepleshkova.github.io/ectc-chem-b2b-localization/)**
 
 ---
 
 <div align="center">
 
-### Автор проекта / Project Author / 项目作者
+### Контакты для обсуждения пилота / Contact / 联系作者
 
 **Екатерина Плешкова (Ekaterina Pleshkova)**  
-*B2B Localization · International R&D Project Management · Chinese (HSK 5) & English (C1)*
+*B2B Localization · Cross-Border R&D Projects · Chinese (HSK 5) & English (C1)*
 
 <p>
   <a href="https://catherinepleshkova.github.io/ectc-chem-b2b-localization/">
-    <img src="https://img.shields.io/badge/Open_Interactive_Demo-008080?style=for-the-badge&logo=githubpages&logoColor=white" alt="Open Demo" />
+    <img src="https://img.shields.io/badge/🌐_Live_Portal-008080?style=for-the-badge" alt="Demo" />
   </a>
   <a href="https://t.me/katerina_pleshkova">
-    <img src="https://img.shields.io/badge/Telegram-@katerina__pleshkova-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+    <img src="https://img.shields.io/badge/✈️_Telegram-26A5E4?style=for-the-badge" alt="Telegram" />
   </a>
   <a href="mailto:catherine.pleshkova@gmail.com">
-    <img src="https://img.shields.io/badge/Email-catherine.pleshkova@gmail.com-0f2c59?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/✉️_Email-0f2c59?style=for-the-badge" alt="Email" />
   </a>
 </p>
 
