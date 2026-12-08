@@ -1,8 +1,5 @@
 <div align="center">
 
-<!-- HERO BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2c59,50:163b73,100:008080&height=220&section=header&text=ECTC%20Tomsk%20%7C%20China%20B2B%20Market%20Entry&fontSize=32&fontColor=ffffff&fontAlignY=38&desc=Turnkey%20Engineering%20Localization%20%26%20Cross-Border%20R%26D%20(RU%20%E2%86%94%20ZH%20%2F%20EN)&descAlignY=62&descSize=16" alt="ECTC Tomsk B2B Localization Banner" width="100%" />
-
 <!-- PRIMARY CTA BUTTONS -->
 <p>
   <a href="https://catherinepleshkova.github.io/ectc-chem-b2b-localization/">
