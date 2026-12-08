@@ -1,22 +1,25 @@
 <div align="center">
-
+  
 <!-- PRIMARY CTA BUTTONS -->
 <p>
-  <a href="https://catherinepleshkova.github.io/ectc-chem-b2b-localization-pet-propject-/">
-    <img src="https://img.shields.io/badge/🚀_OPEN_LIVE_PORTAL-Смотреть_B2B--демо-008080?style=for-the-badge" alt="Live Demo" />
+  <a href="https://catherinepleshkova.github.io/ectc-chem-b2b-localization/">
+    <img src="https://img.shields.io/badge/🚀_1._B2B_PORTAL-Трехъязычная_витрина_(ZH/EN/RU)-008080?style=for-the-badge" alt="Live Demo Portal" />
+  </a>
+  <a href="https://catherinepleshkova.github.io/ectc-chem-b2b-localization/partner-pack.html">
+    <img src="https://img.shields.io/badge/📊_2._PARTNER_PACK-Карта_партнеров_КНР_и_Индии_(PDF)-0f2c59?style=for-the-badge" alt="Partner Pack" />
   </a>
 </p>
 
 <!-- LANGUAGE JUMP BUTTONS -->
 <p>
-  <a href="#-ru--упаковка-инжиниринга-под-рынок-кнр">
-    <img src="https://img.shields.io/badge/🇷🇺_Русский-0f2c59?style=for-the-badge" alt="RU" />
+  <a href="#-ru--упаковка-инжиниринга-и-азиатский-partner-pack">
+    <img src="https://img.shields.io/badge/🇷🇺_Русский-1e427a?style=flat-square" alt="RU" />
   </a>
-  <a href="#-en--b2b-chemtech-localization-kit">
-    <img src="https://img.shields.io/badge/🇬🇧_English-1e427a?style=for-the-badge" alt="EN" />
+  <a href="#-en--b2b-chemtech-localization--partner-kit">
+    <img src="https://img.shields.io/badge/🇬🇧_English-1e427a?style=flat-square" alt="EN" />
   </a>
   <a href="#-zh--中俄化工工程跨境合作方案">
-    <img src="https://img.shields.io/badge/🇨🇳_简体中文-0d9488?style=for-the-badge" alt="ZH" />
+    <img src="https://img.shields.io/badge/🇨🇳_简体中文-0d9488?style=flat-square" alt="ZH" />
   </a>
 </p>
 
@@ -24,6 +27,7 @@
 <p>
   <img src="https://img.shields.io/badge/TRL_Cycle-3_%E2%86%92_8_(Lab_to_Plant)-0f2c59?style=flat-square" alt="TRL" />
   <img src="https://img.shields.io/badge/Standards-GOST_%7C_GB_%7C_PDP-008080?style=flat-square" alt="Standards" />
+  <img src="https://img.shields.io/badge/Target_Markets-China_%26_India-b45309?style=flat-square" alt="Markets" />
   <img src="https://img.shields.io/badge/Languages-RU_%7C_EN_(C1)_%7C_ZH_(HSK_5)-1e427a?style=flat-square" alt="Languages" />
 </p>
 
@@ -31,14 +35,14 @@
 
 ---
 
-## 🇷🇺 RU | Упаковка инжиниринга под рынок КНР
+## 🇷🇺 RU | Упаковка инжиниринга и азиатский Partner Pack
 
-> **Суть решения:** Готовый прототип экспортно-импортной B2B-витрины для **ИХТЦ (Томск)**. Переводит сложные R&D-компетенции на язык денег и стандартов, понятный китайским химтехнопаркам (`化工园区`) и заводам-изготовителям оборудования.
+> **Суть решения:** Двухкомпонентный B2B-пакет для развития международных контрактов **ИХТЦ (Томск)**. Переводит сложные R&D-компетенции на язык стандартов и финансовой выгоды для индустриальных партнеров в **Китае и Индии**.
 
 <table>
   <tr>
     <th width="33%">❌ Проблема (Как обычно)</th>
-    <th width="33%">✅ Решение (В этом прототипе)</th>
+    <th width="33%">✅ Решение (В этом пакете)</th>
     <th width="33%">📈 Бизнес-эффект для ИХТЦ</th>
   </tr>
   <tr>
@@ -52,24 +56,21 @@
     <td>Снижение технических рисков и ускорение согласования ТЗ с поставщиками</td>
   </tr>
   <tr>
-    <td>Односторонний фокус только на «продажу НИОКР»</td>
-    <td><b>Двусторонний B2B-интерфейс:</b> экспорт технологий + аудит китайских заводов (<code>非标设备</code>)</td>
-    <td>Готовая воронка входящих заявок под оба ключевых вектора работы центра</td>
+    <td>Абстрактный поиск контрагентов без привязки к моделям монетизации</td>
+    <td><b>Asia Partner Pack (КНР + Индия):</b> 7 целевых компаний с расчетом R&D-выручки и экономии CapEx</td>
+    <td>Готовая воронка B2B-переговоров по экспорту НИОКР, CSM и прямому сорсингу</td>
   </tr>
 </table>
 
-### Что внутри демо-портала
-* **Переключатель языков `ZH / EN / RU`:** мгновенная смена витрины под целевого контрагента.
-* **Режим локализатора (`RU + Комментарии`):** встроенные методологические сноски — *почему* для китайского рынка выбраны именно эти формулировки.
-* **Интерактивная база терминов:** живой поиск по ключевым понятиям МТХ, катализа и базового инжиниринга.
-
-👉 **[Открыть интерактивный B2B-портал →](https://catherinepleshkova.github.io/ectc-chem-b2b-localization-pet-propject-/)**
+### Навигация по интерактивным модулям
+1. **[Трехъязычный B2B-портал (`ZH / EN / RU`)](https://catherinepleshkova.github.io/ectc-chem-b2b-localization/)** — витрина услуг масштабирования (`TRL 3 → 8`), встроенные методологические заметки локализатора и интерактивный поиск по терминологическому глоссарию.
+2. **[Asia B2B Partner Pack (Китай + Индия)](https://catherinepleshkova.github.io/ectc-chem-b2b-localization/partner-pack.html)** — шорт-лист индустриальных партнеров (Wanhua, Sinopec Catalyst, Jiangsu OEMs, PI Industries, SRF и др.) с фильтрацией по странам и кнопкой выгрузки в PDF.
 
 ---
 
-## 🇬🇧 EN | B2B ChemTech Localization Kit
+## 🇬🇧 EN | B2B ChemTech Localization & Partner Kit
 
-> **Value Proposition:** A turnkey Asian market-entry prototype for **ECTC Tomsk**. Translates lab-to-plant R&D capabilities into the commercial and technical language of Chinese chemical industrial parks (`化工园区`) and OEM equipment vendors.
+> **Value Proposition:** A two-part Asian market-entry prototype for **ECTC Tomsk**, combining technical localization (`RU ↔ ZH / EN`) with an actionable **China & India B2B Partner Pack** focused on R&D monetization and CapEx optimization.
 
 <table>
   <tr>
@@ -88,23 +89,23 @@
     <td>Eliminates spec ambiguities in technical audits & RFPs</td>
   </tr>
   <tr>
-    <td>Static PDF brochures unsuitable for rapid B2B lead capture</td>
-    <td><b>Interactive Web Showcase</b> with built-in inquiry routing & localization rationale</td>
-    <td>Ready-to-deploy digital asset for trade missions & negotiations</td>
+    <td>Unstructured international outreach</td>
+    <td><b>Asia Partner Pack (CN & IN):</b> 7 vetted chemical & CSM leaders mapped to revenue models</td>
+    <td>Ready-to-use BD roadmap for contract R&D, licensing & OEM sourcing</td>
   </tr>
 </table>
 
-👉 **[Launch Live Interactive Demo →](https://catherinepleshkova.github.io/ectc-chem-b2b-localization-pet-propject-/)**
+👉 **[Launch B2B Portal →](https://catherinepleshkova.github.io/ectc-chem-b2b-localization/)** &nbsp;|&nbsp; 👉 **[Open China & India Partner Pack →](https://catherinepleshkova.github.io/ectc-chem-b2b-localization/partner-pack.html)**
 
 ---
 
 ## 🇨🇳 ZH | 中俄化工工程跨境合作方案
 
-> **核心价值：** 专为**托木斯克化工工程技术中心（ECTC）**打造的面向中国工业级 B2B 客户的数字化展示原型。打通俄罗斯实验室研发与全球供应链之间的语言与标准壁垒。
+> **核心价值：** 专为**托木斯克化工工程技术中心（ECTC）**打造的面向中国与印度工业级 B2B 客户的数字化展示与合作原型，打通实验室研发与全球供应链之间的语言与标准壁垒。
 
 <table>
   <tr>
-    <th width="33%">⚙️ 核心业务模块</th>
+    <th width="33%">⚙️ 核心模块</th>
     <th width="33%">🎯 解决的行业痛点</th>
     <th width="33%">🤝 合作交付物</th>
   </tr>
@@ -119,13 +120,13 @@
     <td>中国优质设备商技术审计与标准适配</td>
   </tr>
   <tr>
-    <td><b>中俄英三语术语标准库</b></td>
+    <td><b>中俄英三语术语库与合作名录</b></td>
     <td>跨国研发与商务谈判中的专业词汇歧义</td>
-    <td>网页端实时检索术语库（涵盖催化与精细化工）</td>
+    <td>网页端实时检索术语库及中印重点企业合作路径</td>
   </tr>
 </table>
 
-👉 **[点击访问三语交互式演示门户 →](https://catherinepleshkova.github.io/ectc-chem-b2b-localization-pet-propject-/)**
+👉 **[访问三语交互式演示门户 →](https://catherinepleshkova.github.io/ectc-chem-b2b-localization/)**
 
 ---
 
@@ -140,11 +141,14 @@
   <a href="https://catherinepleshkova.github.io/ectc-chem-b2b-localization/">
     <img src="https://img.shields.io/badge/🌐_Live_Portal-008080?style=for-the-badge" alt="Demo" />
   </a>
+  <a href="https://catherinepleshkova.github.io/ectc-chem-b2b-localization/partner-pack.html">
+    <img src="https://img.shields.io/badge/📊_Partner_Pack-0f2c59?style=for-the-badge" alt="Partner Pack" />
+  </a>
   <a href="https://t.me/katerina_pleshkova">
     <img src="https://img.shields.io/badge/✈️_Telegram-26A5E4?style=for-the-badge" alt="Telegram" />
   </a>
   <a href="mailto:catherine.pleshkova@gmail.com">
-    <img src="https://img.shields.io/badge/✉️_Email-0f2c59?style=for-the-badge" alt="Email" />
+    <img src="https://img.shields.io/badge/✉️_Email-1e427a?style=for-the-badge" alt="Email" />
   </a>
 </p>
 
