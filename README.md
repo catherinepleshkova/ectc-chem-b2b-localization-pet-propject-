@@ -2,7 +2,7 @@
 
 <!-- PRIMARY CTA BUTTONS -->
 <p>
-  <a href="https://catherinepleshkova.github.io/ectc-chem-b2b-localization/">
+  <a href="https://catherinepleshkova.github.io/ectc-chem-b2b-localization-pet-propject-/">
     <img src="https://img.shields.io/badge/🚀_OPEN_LIVE_PORTAL-Смотреть_B2B--демо-008080?style=for-the-badge" alt="Live Demo" />
   </a>
 </p>
@@ -63,7 +63,7 @@
 * **Режим локализатора (`RU + Комментарии`):** встроенные методологические сноски — *почему* для китайского рынка выбраны именно эти формулировки.
 * **Интерактивная база терминов:** живой поиск по ключевым понятиям МТХ, катализа и базового инжиниринга.
 
-👉 **[Открыть интерактивный B2B-портал →](https://catherinepleshkova.github.io/ectc-chem-b2b-localization/)**
+👉 **[Открыть интерактивный B2B-портал →](https://catherinepleshkova.github.io/ectc-chem-b2b-localization-pet-propject-/)**
 
 ---
 
@@ -94,7 +94,7 @@
   </tr>
 </table>
 
-👉 **[Launch Live Interactive Demo →](https://catherinepleshkova.github.io/ectc-chem-b2b-localization/)**
+👉 **[Launch Live Interactive Demo →](https://catherinepleshkova.github.io/ectc-chem-b2b-localization-pet-propject-/)**
 
 ---
 
@@ -125,7 +125,7 @@
   </tr>
 </table>
 
-👉 **[点击访问三语交互式演示门户 →](https://catherinepleshkova.github.io/ectc-chem-b2b-localization/)**
+👉 **[点击访问三语交互式演示门户 →](https://catherinepleshkova.github.io/ectc-chem-b2b-localization-pet-propject-/)**
 
 ---
 
