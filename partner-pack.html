@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ECTC Tomsk | Asia B2B Partner Pack (China & India)</title>
+  <style>
+    :root {
+      --navy: #0f2c59;
+      --navy-dark: #091d3e;
+      --teal: #008080;
+      --teal-light: #e6f4f4;
+      --gold: #b45309;
+      --gold-bg: #fef3c7;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #cbd5e1;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 1.5rem 1rem 3rem;
+    }
+
+    .page {
+      max-width: 1020px;
+      margin: 0 auto;
+      background: var(--card);
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(15, 44, 89, 0.08);
+      overflow: hidden;
+    }
+
+    /* Interactive Top Toolbar */
+    .top-toolbar {
+      background: var(--navy-dark);
+      padding: 0.85rem 2.75rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .back-link {
+      color: #5eead4;
+      text-decoration: none;
+      font-size: 0.86rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+    .back-link:hover { text-decoration: underline; }
+
+    .toolbar-controls {
+      display: flex;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .filter-btn {
+      background: rgba(255, 255, 255, 0.12);
+      color: #e2e8f0;
+      border: none;
+      padding: 0.4rem 0.85rem;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .filter-btn.active {
+      background: var(--teal);
+      color: #ffffff;
+    }
+    .print-btn {
+      background: #f59e0b;
+      color: #0f172a;
+      border: none;
+      padding: 0.42rem 0.9rem;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+      margin-left: 0.35rem;
+    }
+    .print-btn:hover { background: #fbbf24; }
+
+    /* Header */
+    .header {
+      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 70%, #164e63 100%);
+      color: #fff;
+      padding: 2.35rem 2.75rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+    .eyebrow {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #5eead4;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+    .header h1 {
+      font-size: 1.85rem;
+      line-height: 1.2;
+      margin-bottom: 0.6rem;
+    }
+    .header p {
+      color: #cbd5e1;
+      font-size: 0.95rem;
+      max-width: 640px;
+    }
+    .meta-box {
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 8px;
+      padding: 0.9rem 1.1rem;
+      font-size: 0.82rem;
+      min-width: 220px;
+    }
+    .meta-box div { margin-bottom: 0.25rem; }
+    .meta-box strong { color: #5eead4; }
+
+    /* Content */
+    .content { padding: 2.25rem 2.75rem; }
+
+    /* Revenue Models Strip */
+    .section-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--navy);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      border-bottom: 2px solid var(--navy);
+      padding-bottom: 0.45rem;
+      margin-bottom: 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .section-title span {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--teal);
+      text-transform: none;
+      letter-spacing: 0;
+    }
+
+    .models-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+      margin-bottom: 2.25rem;
+    }
+    @media (max-width: 820px) { .models-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 500px) { .models-grid { grid-template-columns: 1fr; } }
+
+    .model-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--teal);
+      border-radius: 8px;
+      padding: 1rem;
+    }
+    .model-kpi {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 0.25rem;
+    }
+    .model-name {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--teal);
+      margin-bottom: 0.35rem;
+    }
+    .model-desc {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    /* Partner Cards */
+    .region-section { margin-bottom: 2.25rem; }
+    .region-section.hidden { display: none; }
+
+    .partner-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .partner-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.15rem 1.35rem;
+      display: grid;
+      grid-template-columns: 1.15fr 1.45fr;
+      gap: 1.25rem;
+      align-items: center;
+      background: #fff;
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+    .partner-item:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(15, 44, 89, 0.06);
+    }
+    @media (max-width: 768px) { .partner-item { grid-template-columns: 1fr; } }
+
+    .p-name {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--navy);
+    }
+    .p-loc {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 0.4rem;
+    }
+    .p-profile {
+      font-size: 0.86rem;
+      color: var(--text);
+    }
+
+    .p-finance {
+      background: var(--teal-light);
+      border-left: 3.5px solid var(--teal);
+      padding: 0.85rem 1rem;
+      border-radius: 0 8px 8px 0;
+    }
+    .p-fin-tag {
+      display: inline-block;
+      background: var(--gold-bg);
+      color: var(--gold);
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 0.12rem 0.5rem;
+      border-radius: 4px;
+      text-transform: uppercase;
+      margin-bottom: 0.35rem;
+    }
+    .p-fin-text {
+      font-size: 0.86rem;
+      color: #0f172a;
+    }
+
+    /* Footer */
+    .footer {
+      background: #f8fafc;
+      border-top: 1px solid var(--border);
+      padding: 1.25rem 2.75rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .footer strong { color: var(--navy); }
+
+    @media print {
+      body { background: #fff; padding: 0; }
+      .page { box-shadow: none; border-radius: 0; }
+      .top-toolbar { display: none !important; }
+      .partner-item:hover { transform: none; box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page">
+    <div class="top-toolbar">
+      <a href="index.html" class="back-link">← Назад к B2B-порталу ИХТЦ</a>
+      <div class="toolbar-controls">
+        <button class="filter-btn active" onclick="filterRegion('all', this)">Все партнеры (7)</button>
+        <button class="filter-btn" onclick="filterRegion('china', this)">🇨🇳 Китай (4)</button>
+        <button class="filter-btn" onclick="filterRegion('india', this)">🇮🇳 Индия (3)</button>
+        <button class="print-btn" onclick="window.print()">🖨 Сохранить PDF</button>
+      </div>
+    </div>
+
+    <div class="header">
+      <div>
+        <div class="eyebrow">Strategic B2B Partner Pack · China & India</div>
+        <h1>Индустриальные партнеры в Азии для ИХТЦ (Томск)</h1>
+        <p>Карта целевых корпораций и инжиниринговых кластеров КНР и Индии: модели монетизации R&D, экспорт технологий (TRL 3–8) и оптимизация CapEx при закупке оборудования.</p>
+      </div>
+      <div class="meta-box">
+        <div><strong>Фокус:</strong> МТХ, катализ, PDP</div>
+        <div><strong>География:</strong> КНР + Индия</div>
+        <div><strong>Подготовила:</strong> Е. Плешкова</div>
+        <div><strong>Контакт:</strong> @katerina_pleshkova</div>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="section-title">
+        1. Финансовая архитектура партнерств
+        <span>4 модели прямой монетизации и экономии для ИХТЦ</span>
+      </div>
+
+      <div class="models-grid">
+        <div class="model-card">
+          <div class="model-kpi">TRL 3 → 6</div>
+          <div class="model-name">Экспорт R&D и лицензий</div>
+          <div class="model-desc">Поэтапные валютные транши за разработку катализаторов и передачу ИДП (PDP) крупным химическим корпорациям Азии.</div>
+        </div>
+        <div class="model-card">
+          <div class="model-kpi">-25…40% CapEx</div>
+          <div class="model-name">Прямой сорсинг в КНР</div>
+          <div class="model-desc">Закупка нестандартных реакторов и колонн напрямую у заводов Цзянсу без наценки торговых посредников.</div>
+        </div>
+        <div class="model-card">
+          <div class="model-kpi">40–60% маржа</div>
+          <div class="model-name">Контрактный синтез (CSM)</div>
+          <div class="model-desc">Выпуск опытных и малотоннажных партий спецхимии и интермедиатов для фарм- и агрохимических компаний Индии.</div>
+        </div>
+        <div class="model-card">
+          <div class="model-kpi">БРИКС / ШОС</div>
+          <div class="model-name">Софинансирование НИОКР</div>
+          <div class="model-desc">Привлечение межгосударственных грантов и соинвестиций под совместные пилотные установки РФ — КНР / Индия.</div>
+        </div>
+      </div>
+
+      <div class="region-section" data-region="china">
+        <div class="section-title">
+          2. Шорт-лист целевых партнеров: 🇨🇳 Китай (КНР)
+          <span>Оборудование, нефтехимия и промышленный катализ</span>
+        </div>
+
+        <div class="partner-list">
+          <div class="partner-item">
+            <div>
+              <div class="p-name">Wanhua Chemical Group (万华化学)</div>
+              <div class="p-loc">Яньтай, пров. Шаньдун · Мировой топ-20 химкомпаний</div>
+              <div class="p-profile">Глобальный лидер в полиуретанах, специальных мономерах и тонкой химии с многомиллиардным R&D-бюджетом.</div>
+            </div>
+            <div class="p-finance">
+              <div class="p-fin-tag">Финансовая выгода: R&D-контракты + роялти</div>
+              <div class="p-fin-text">Wanhua активно выкупает внешние разработки на стадии TRL 3–5. ИХТЦ может продавать заказные НИОКР по катализаторам и новым полимерным добавкам с оплатой по вехам (milestones).</div>
+            </div>
+          </div>
+
+          <div class="partner-item">
+            <div>
+              <div class="p-name">Sinopec Catalyst Co., Ltd. (中石化催化剂)</div>
+              <div class="p-loc">Пекин · Крупнейший производитель катализаторов в Азии</div>
+              <div class="p-profile">Разработка и выпуск промышленных катализаторов для нефтехимии и органического синтеза.</div>
+            </div>
+            <div class="p-finance">
+              <div class="p-fin-tag">Финансовая выгода: Высокомаржинальный B2B-сервис</div>
+              <div class="p-fin-text">Совместная адаптация и пилотные испытания каталитических систем под российское и азиатское сырье; доступ к крупным промышленным заказам на регенерацию и поставку.</div>
+            </div>
+          </div>
+
+          <div class="partner-item">
+            <div>
+              <div class="p-name">Кластер химмашиностроения Цзянсу (Jiangsu OEMs)</div>
+              <div class="p-loc">Нанкин / Уси, пров. Цзянсу · Нестандартное оборудование (非标设备)</div>
+              <div class="p-profile">Специализированные заводы по выпуску эмалированных/титановых реакторов, колонн и пилотных модулей.</div>
+            </div>
+            <div class="p-finance">
+              <div class="p-fin-tag">Финансовая выгода: Рост маржи на проектах «под ключ»</div>
+              <div class="p-fin-text">Прямой технический аудит и адаптация КД под ГОСТ позволяют ИХТЦ комплектовать установки для российских заказчиков на 25–40% дешевле рыночных предложений трейдеров.</div>
+            </div>
+          </div>
+
+          <div class="partner-item">
+            <div>
+              <div class="p-name">Continuous Flow Tech Hubs (Шанхай / Шэньчжэнь)</div>
+              <div class="p-loc">Шанхай · Микрореакторные системы и проточный синтез</div>
+              <div class="p-profile">Производители оборудования для непрерывного синтеза (Flow Chemistry) в фарме и тонкой химии.</div>
+            </div>
+            <div class="p-finance">
+              <div class="p-fin-tag">Финансовая выгода: Ускорение оборота капитала в НИОКР</div>
+              <div class="p-fin-text">Внедрение китайских пилотных проточных модулей сокращает сроки масштабирования от колбы до опытной партии с 12–18 до 4–6 месяцев, позволяя брать больше контрактов в год.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="region-section" data-region="india" style="margin-bottom: 0;">
+        <div class="section-title">
+          3. Шорт-лист целевых партнеров: 🇮🇳 Индия
+          <span>Контрактный синтез (CSM), API и интермедиаты</span>
+        </div>
+
+        <div class="partner-list">
+          <div class="partner-item">
+            <div>
+              <div class="p-name">PI Industries Ltd.</div>
+              <div class="p-loc">Гургаон / Удайпур · Лидер контрактного синтеза (CSM)</div>
+              <div class="p-profile">Выполняет заказной R&D и промышленный синтез сложных молекул для мировых агрохимических и химконцернов.</div>
+            </div>
+            <div class="p-finance">
+              <div class="p-fin-tag">Финансовая выгода: Долгосрочный валютный cash-flow</div>
+              <div class="p-fin-text">Индийские CSM-игроки ищут внешние R&D-центры для разгрузки своих лабораторий на этапе поиска маршрута синтеза и катализа, оплачивая работу по модели FTE (оплата команды исследователей).</div>
+            </div>
+          </div>
+
+          <div class="partner-item">
+            <div>
+              <div class="p-name">SRF Limited (Specialty Chemicals)</div>
+              <div class="p-loc">Гургаон / Бхивади · Фторхимия и спецреагенты</div>
+              <div class="p-profile">Один из крупнейших в Индии производителей фторсодержащих интермедиатов для фармацевтики и электроники.</div>
+            </div>
+            <div class="p-finance">
+              <div class="p-fin-tag">Финансовая выгода: Совместные PDP и импортозамещение</div>
+              <div class="p-fin-text">Высокая добавленная стоимость спецхимии; кооперация позволяет обмениваться технологическими пакетами (PDP) и закрывать дефицитные позиции для российских промышленных заказчиков.</div>
+            </div>
+          </div>
+
+          <div class="partner-item">
+            <div>
+              <div class="p-name">Deccan Fine Chemicals / Navin Fluorine</div>
+              <div class="p-loc">Хайдарабад / Мумбаи · Фармсубстанции (API) и интермедиаты</div>
+              <div class="p-profile">Крупные контрактные производители субстанций, снижающие зависимость от китайских базовых интермедиатов.</div>
+            </div>
+            <div class="p-finance">
+              <div class="p-fin-tag">Финансовая выгода: Монетизация технологий без тяжелого CapEx</div>
+              <div class="p-fin-text">Схема «разработка технологии в ИХТЦ → промышленная наработка на мощностях в Индии» дает ИХТЦ долю в марже продукта без необходимости строить дорогой завод в РФ.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div><strong>Екатерина Плешкова</strong> · Международные B2B-проекты, локализация (ZH / EN) и развитие партнерств</div>
+      <div>Подготовлено специально для руководства ИХТЦ (Томск) · 2026</div>
+    </div>
+  </div>
+
+  <script>
+    function filterRegion(region, btnEl) {
+      document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+      if (btnEl) btnEl.classList.add('active');
+
+      document.querySelectorAll('.region-section').forEach(sec => {
+        if (region === 'all' || sec.getAttribute('data-region') === region) {
+          sec.classList.remove('hidden');
+        } else {
+          sec.classList.add('hidden');
+        }
+      });
+    }
+  </script>
+</body>
+</html>
