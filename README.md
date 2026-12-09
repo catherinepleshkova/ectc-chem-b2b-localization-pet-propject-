@@ -2,10 +2,10 @@
   
 <!-- PRIMARY CTA BUTTONS -->
 <p>
-  <a href="https://catherinepleshkova.github.io/ectc-chem-b2b-localization/">
+  <a href="https://catherinepleshkova.github.io/ectc-chem-b2b-localization-pet-propject-/">
     <img src="https://img.shields.io/badge/🚀_1._B2B_PORTAL-Трехъязычная_витрина_(ZH/EN/RU)-008080?style=for-the-badge" alt="Live Demo Portal" />
   </a>
-  <a href="https://catherinepleshkova.github.io/ectc-chem-b2b-localization/partner-pack.html">
+  <a href="https://catherinepleshkova.github.io/ectc-chem-b2b-localization-pet-propject-/partner-pack.html">
     <img src="https://img.shields.io/badge/📊_2._PARTNER_PACK-Карта_партнеров_КНР_и_Индии_(PDF)-0f2c59?style=for-the-badge" alt="Partner Pack" />
   </a>
 </p>
@@ -63,8 +63,8 @@
 </table>
 
 ### Навигация по интерактивным модулям
-1. **[Трехъязычный B2B-портал (`ZH / EN / RU`)](https://catherinepleshkova.github.io/ectc-chem-b2b-localization/)** — витрина услуг масштабирования (`TRL 3 → 8`), встроенные методологические заметки локализатора и интерактивный поиск по терминологическому глоссарию.
-2. **[Asia B2B Partner Pack (Китай + Индия)](https://catherinepleshkova.github.io/ectc-chem-b2b-localization/partner-pack.html)** — шорт-лист индустриальных партнеров (Wanhua, Sinopec Catalyst, Jiangsu OEMs, PI Industries, SRF и др.) с фильтрацией по странам и кнопкой выгрузки в PDF.
+1. **[Трехъязычный B2B-портал (`ZH / EN / RU`)](https://catherinepleshkova.github.io/ectc-chem-b2b-localization-pet-propject-/)** — витрина услуг масштабирования (`TRL 3 → 8`), встроенные методологические заметки локализатора и интерактивный поиск по терминологическому глоссарию.
+2. **[Asia B2B Partner Pack (Китай + Индия)](https://catherinepleshkova.github.io/ectc-chem-b2b-localization-pet-propject-/partner-pack.html)** — шорт-лист индустриальных партнеров (Wanhua, Sinopec Catalyst, Jiangsu OEMs, PI Industries, SRF и др.) с фильтрацией по странам и кнопкой выгрузки в PDF.
 
 ---
 
@@ -95,7 +95,7 @@
   </tr>
 </table>
 
-👉 **[Launch B2B Portal →](https://catherinepleshkova.github.io/ectc-chem-b2b-localization/)** &nbsp;|&nbsp; 👉 **[Open China & India Partner Pack →](https://catherinepleshkova.github.io/ectc-chem-b2b-localization/partner-pack.html)**
+👉 **[Launch B2B Portal →](https://catherinepleshkova.github.io/ectc-chem-b2b-localization-pet-propject-/)** &nbsp;|&nbsp; 👉 **[Open China & India Partner Pack →](https://catherinepleshkova.github.io/ectc-chem-b2b-localization-pet-propject-/partner-pack.html)**
 
 ---
 
@@ -126,7 +126,7 @@
   </tr>
 </table>
 
-👉 **[访问三语交互式演示门户 →](https://catherinepleshkova.github.io/ectc-chem-b2b-localization/)**
+👉 **[访问三语交互式演示门户 →](https://catherinepleshkova.github.io/ectc-chem-b2b-localization-pet-propject-/)**
 
 ---
 
